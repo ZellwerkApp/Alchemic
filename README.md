@@ -18,3 +18,8 @@ Ein Action-Roguelike im Pixelstil für das Handy. Ein Alchemist zieht aus seinem
 - Echtzeitkämpfe, Gegnergruppen, Elite-Gegner, Urnen, Truhen, Oasen
 - Stufenaufstieg mit Auswahl aus 3 Gaben
 - 15 Ebenen in 3 Gebieten (Wüste, Ruinen, Iram), Boss auf Ebene 5, 10 und 15
+
+## Stand v0.3
+- Ausrüstung: 5 Plätze (Kopf, Brust, Waffe, Amulett, Ring), jeder Gegenstand mit einem Vorteil und einem Nachteil, 4 Seltenheiten
+- Rundes Zelt mit Stoffbahnen; 9 freischaltbare Bereiche (Wandtuch, Bannstandarte, Regal, Terrarium, Waffenständer, Schatulle, Falkenkäfig, Wasserpfeife, Goldene Lampe)
+- Fluchzelt mit Paktaltar: 8 Pakte mit starkem Vorteil und starkem Nachteil (max. 3), dazu Fluchschreine in der Tiefe

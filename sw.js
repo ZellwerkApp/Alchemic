@@ -1,5 +1,5 @@
 // Offline-Cache für Alchemic. Bei neuen Versionen VERSION erhöhen.
-const VERSION = 'alchemic-v0.2.1';
+const VERSION = 'alchemic-v0.3';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
