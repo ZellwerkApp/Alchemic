@@ -1,0 +1,15 @@
+{
+  "name": "Alchemic",
+  "short_name": "Alchemic",
+  "description": "Action-Roguelike: Ein Alchemist, ein Djinn und die versunkene Stadt Iram.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#2a1423",
+  "theme_color": "#2a1423",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
